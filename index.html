@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>KingShop | Home</title>
+	<script src="./scripts/slider.js" type="module" defer></script>
+
+	<!-- Fonts -->
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+		rel="stylesheet">
+
+	<!-- CSS -->
+	<link rel="stylesheet" href="./styles/globals.css">
+	<link rel="stylesheet" href="./styles/header.css">
+	<link rel="stylesheet" href="./styles/components.css">
+	<link rel="stylesheet" href="./styles/main.css">
+	<link rel="stylesheet" href="./styles/footer.css">
+
+	<!-- Favicon -->
+	<link rel="icon" href="./icons/logo-shopkong.svg" type="image/x-icon" />
+</head>
+
+<body>
+	<!-- <section class="top-bar">
+		<div class="top-bar__inner container">
+			<div class="top-bar__group">
+				<p class="top-bar__item">Доставка</p>
+				<p class="top-bar__item">Статус заказа</p>
+			</div>
+			<div class="top-bar__group">
+				<p class="top-bar__item">8-999-99-99</p>
+			</div>
+		</div>
+	</section> -->
+	<header>
+		<div class="container header-container">
+			<div class="header-logo">
+				<a href="#" class="header-logo__img">
+					<img src="./icons/logo-shopkong.svg" alt="Логотип KongShop">
+				</a>
+				<span class="header-logo__text">KingShoes</span>
+			</div>
+
+			<nav class="container header-menu">
+				<ul class="header-menu__list">
+					<li class="header-menu__item">
+						<a href="#woman">Каталог</a>
+					</li>
+					<li class="header-menu__item">
+						<a href="#woman">Женщины</a>
+					</li>
+					<li class="header-menu__item">
+						<a href="#man">Мужчины</a>
+					</li>
+					<li class="header-menu__item">
+						<a href="#children">Дети</a>
+					</li>
+					<li class="header-menu__item">
+						<a href="#contact">Контакты</a>
+					</li>
+				</ul>
+			</nav>
+
+			<div class="header-tools">
+				<button class="header-tools__search">
+					<img src="./icons/icon-search.svg" alt="Поиск">
+				</button>
+				<input type="text" id="search-input" placeholder="Кроссовки Step">
+				<button class="header-tools__contact">
+					<img src="./icons/icon-phone.svg" alt="Поиск">
+				</button>
+				<button class="header-tools__account">
+					<img src="./icons/icon-account.svg" alt="Вход в личный кабинет">
+				</button>
+				<button class="header-tools__basket">
+					<img src="./icons/icon-basket.svg" alt="Корзина">
+				</button>
+			</div>
+			<button class="header-mobile-menu">
+				<img src="./icons/icon-mob-menu.svg" alt="Мобильное меню">
+			</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="slider-section">
+			<div class="slider"></div>
+			<button class="prev">&#10094;</button>
+			<button class="next">&#10095;</button>
+		</section>
+
+		<section class="container">
+			<div class="container-hero">
+				<h1 class="hero-left">Обувь для всей семьи <br>от Dr.King</h1>
+				<p class="hero-right">
+					Мы — официальный представитель китайского бренда Dr.King в России. Предлагаем анатомическую
+					обувь для взрослых и детей, ортопедические стельки и аксессуары. Главные приоритеты — комфорт,
+					качество материалов и здоровье ваших ног. Каждая модель разработана с учётом биомеханики стопы.
+				</p>
+			</div>
+		</section>
+
+		<section class="products-section container">
+			<h2 class="products-section__title">Популярные модели</h2>
+			<div class="products-grid">
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod1.jpg" alt="Кроссовки King Air Flow">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Air Flow</h3>
+						<p class="product-card__description">Легкие дышащие кроссовки для повседневной носки</p>
+						<div class="product-card__price">7 990 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/ prod2.jpg" alt="Кроссовки King Runner Pro">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Runner Pro</h3>
+						<p class="product-card__description">Профессиональные беговые кроссовки с амортизацией</p>
+						<div class="product-card__price">9 490 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod3.jpg" alt="Кроссовки King Urban">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Urban</h3>
+						<p class="product-card__description">Стильные городские кроссовки из натуральной кожи</p>
+						<div class="product-card__price">8 490 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod4.jpg" alt="Кроссовки King Trail">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Trail</h3>
+						<p class="product-card__description">Треккинговые кроссовки с усиленной подошвой</p>
+						<div class="product-card__price">10 990 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod5.jpg" alt="Кроссовки King Flex">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Flex</h3>
+						<p class="product-card__description">Гибкие кроссовки для тренировок в зале</p>
+						<div class="product-card__price">6 990 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod6.jpg" alt="Кроссовки King Classic">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Classic</h3>
+						<p class="product-card__description">Классическая модель на каждый день</p>
+						<div class="product-card__price">7 490 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod7.jpg" alt="Кроссовки King Classic">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Classic</h3>
+						<p class="product-card__description">Классическая модель на каждый день</p>
+						<div class="product-card__price">7 490 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+				<div class="product-card">
+					<div class="product-card__image">
+						<img src="./images/product cards/prod8.jpg" alt="Кроссовки King Classic">
+					</div>
+					<div class="product-card__info">
+						<h3 class="product-card__title">King Classic</h3>
+						<p class="product-card__description">Классическая модель на каждый день</p>
+						<div class="product-card__price">7 490 ₽</div>
+						<button class="product-card__button">В корзину</button>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+
+	</footer>
+</body>
+
+</html>
